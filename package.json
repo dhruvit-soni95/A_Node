@@ -1,0 +1,23 @@
+{
+  "name": "node_new",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "tessituraClient.js",
+  "directories": {
+    "example": "examples"
+  },
+  "scripts": {
+    "start": "node examples/fetchAllPerformancesDetails.js",
+    "login": "node examples/login.js"
+  },
+  "dependencies": {
+    "axios": "^1.13.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
